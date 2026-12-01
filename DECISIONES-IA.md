@@ -882,3 +882,10 @@ Registro de cada sesión relevante en la que un desarrollador trabajó con IA. D
   - Sin revisión de terminación después de la revisión manual.
   - Mover CG-103 en Jira.
   - Tres tests existentes que abren `/alumno` ahora piden la rutina del día sin respuesta declarada (MSW solo lo advierte).
+
+## 2026-11-30 — Matriz de trazabilidad al cierre [US12, US22]
+
+- Pedido: al medir los OKR del informe final, RN-PLAN-16 figuraba sin test y RN-PLAN-23 no tenía fila en la matriz.
+- Verificación: las dos reglas tienen tests desde US12 (21/11) y US22 (24/11) en back y front; la matriz no se había actualizado en esos commits. RN-NOT-02 y 03 ya estaban cubiertas por la fila RN-NOT-01 … RN-NOT-04.
+- Cambio: filas de RN-PLAN-16 y RN-PLAN-23 con sus tests, pantalla y tests del front en US22, y nota del cierre. Solo documentación: no se tocaron tests ni código.
+- Resultado: todas las reglas vigentes tienen test o se cumplen por diseño (RN-PLAN-17).
