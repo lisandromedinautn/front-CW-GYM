@@ -889,3 +889,10 @@ Registro de cada sesión relevante en la que un desarrollador trabajó con IA. D
 - Verificación: las dos reglas tienen tests desde US12 (21/11) y US22 (24/11) en back y front; la matriz no se había actualizado en esos commits. RN-NOT-02 y 03 ya estaban cubiertas por la fila RN-NOT-01 … RN-NOT-04.
 - Cambio: filas de RN-PLAN-16 y RN-PLAN-23 con sus tests, pantalla y tests del front en US22, y nota del cierre. Solo documentación: no se tocaron tests ni código.
 - Resultado: todas las reglas vigentes tienen test o se cumplen por diseño (RN-PLAN-17).
+
+## 2026-12-06 — Logo de CW-GYM [T28, CG-106]
+
+- Pedido de Julián: usar el logo provisto en `cwgym.jpeg` en toda la aplicación.
+- Herramienta y modelo: OpenCode · GPT-6.2 Sol.
+- Implementación: se reemplazaron las marcas tipográficas del ingreso y del encabezado compartido y se agregó el favicon. Las tres superficies usan el mismo recurso WebP con la proporción original.
+- La misma sesión incluyó los índices de PostgreSQL (T27, CG-105), registrados en el repositorio del back.

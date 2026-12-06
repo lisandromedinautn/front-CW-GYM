@@ -106,6 +106,7 @@ Mapa del repo para navegar sin recorrer carpetas. **Se actualiza en el mismo com
 | `presentacion/ruta-protegida/RutaProtegida.tsx` | Guard por rol: sin sesión lleva al ingreso, con otro rol muestra "sin acceso" (RN-IDE-03) | ✅ |
 | `presentacion/menu/MenuPrincipal.tsx` | Marco de cancha (T19): marca, menú por rol con `NavLink` y color de sección (RN-UI-IDE-01), "Salir" y la franja de la sección actual. Recibe contenido extra por ruta (`extras`), que compone `Aplicacion.tsx` (contador de notificaciones, US21) | ✅ |
 | `presentacion/menu/DisenioConMenu.tsx` | Layout con el menú para las rutas por rol | ✅ |
+| `public/cwgym.webp` (en la raíz del repo) | Logo usado en ingreso, menú de todos los roles y favicon (T28) | ✅ |
 | `presentacion/acceso-del-dia/AccesoDelDia.tsx` | Columna derecha de la tarjeta "Hoy" del Alumno: en la cancha, el título y una flecha ámbar; el nombre accesible es la acción con el título (T25) | ✅ |
 | `presentacion/inicio/PaginaInicio.tsx` | Inicio de cada rol: "Panel del {rol}" con una tarjeta de acceso por opción del menú (T20) y, debajo, lo que la raíz de composición sume para el rol (la sección "Hoy" del Alumno, T25) | ✅ |
 | `presentacion/proximamente/Proximamente.tsx` | Texto para las rutas que todavía no tienen página | ✅ |
