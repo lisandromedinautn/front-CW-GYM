@@ -1108,6 +1108,8 @@ input.campo-codigo {
   position: relative;
   display: grid;
   align-content: center;
+  justify-items: center;
+  text-align: center;
   gap: var(--esp-2);
   padding: var(--esp-6) var(--esp-4) var(--esp-7);
   background: var(--color-cancha);
