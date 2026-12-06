@@ -38,11 +38,11 @@ La comparación sistemática entre lo prescripto y lo realizado, serie por serie
 
 ## Brand Commitments
 
-Sin identidad previa: CW-GYM es el nombre del proyecto y no hay logo, colores ni tipografía obligatorios. La identidad visual se define en la épica US24. El título del documento es "Sistema de Entrenamiento de Gimnasio".
+CW-GYM es el nombre del proyecto. El logo oficial provisto para T28 se usa en el ingreso, el encabezado y el icono de la pestaña. El título del documento es "Sistema de Entrenamiento de Gimnasio".
 
 ## Evidence on Hand
 
-* No hay logo, fotografías, testimonios ni datos de clientes: no se inventan.
+* El recurso del logo está en `public/cwgym.webp`. No hay fotografías, testimonios ni datos de clientes: no se inventan.
 * Hay un dataset de ejercicios con GIFs (© Gym visual, atribución obligatoria), que se ven durante el entrenamiento.
 
 ## Product Principles

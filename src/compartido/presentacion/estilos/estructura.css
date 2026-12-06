@@ -27,13 +27,7 @@
 
 .marca {
   grid-area: marca;
-  font-family: var(--fuente-rotulo);
-  font-size: var(--texto-titulo-3);
-  font-weight: var(--peso-fuerte);
-  letter-spacing: var(--tracking-rotulo-ancho);
-  /* Blanco de cancha: el ámbar queda solo para lo vivo (decidido por Ulises el 25/11/2026). */
-  color: var(--color-sobre-cancha);
-  white-space: nowrap;
+  border-radius: var(--radio-chico);
 }
 
 /* Pestañas del menú: rótulos en caps condensadas; la activa en blanco con su color de sección. */
