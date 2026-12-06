@@ -13,11 +13,19 @@ export function PaginaIngreso() {
 
   return (
     <main className="ingreso">
-      {/* Cancha de ingreso (T20): hace de marco, porque el ingreso no tiene menú. Es decorativa. */}
-      <div className="ingreso-cancha" aria-hidden="true">
-        <p className="ingreso-marca">CW-GYM</p>
-        <p className="ingreso-lema">Sistema de Entrenamiento de Gimnasio</p>
-        <span className="ingreso-franja" />
+      {/* Cancha de ingreso (T20): hace de marco, porque el ingreso no tiene menú. */}
+      <div className="ingreso-cancha">
+        <img
+          className="ingreso-marca"
+          src={`${import.meta.env.BASE_URL}cwgym.webp`}
+          alt="CW-GYM"
+          width={384}
+          height={384}
+        />
+        <p className="ingreso-lema" aria-hidden="true">
+          Sistema de Entrenamiento de Gimnasio
+        </p>
+        <span className="ingreso-franja" aria-hidden="true" />
       </div>
       <form className="tarjeta formulario-ingreso" onSubmit={enviar}>
         <h1>Ingresar al sistema</h1>

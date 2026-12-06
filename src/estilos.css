@@ -1114,12 +1114,9 @@ input.campo-codigo {
   color: var(--color-sobre-cancha);
 }
 .ingreso-marca {
-  margin: 0;
-  font-family: var(--fuente-rotulo);
-  font-size: var(--cifra-2);
-  font-weight: var(--peso-fuerte);
-  letter-spacing: var(--tracking-rotulo-ancho);
-  line-height: 1;
+  width: 5.5rem;
+  height: auto;
+  border-radius: var(--radio-medio);
 }
 .ingreso-lema {
   margin: 0;
@@ -1159,7 +1156,7 @@ input.campo-codigo {
     padding: var(--esp-8);
   }
   .ingreso-marca {
-    font-size: var(--cifra-1);
+    width: 12rem;
   }
   .ingreso-franja {
     inset: 0 0 0 auto;

@@ -56,9 +56,13 @@ export function MenuPrincipal({ extras = {} }: Props) {
   return (
     <header className="marco" style={estiloMarco}>
       <div className="marco-interior">
-        <span className="marca" aria-hidden="true">
-          CW-GYM
-        </span>
+        <img
+          className="marca"
+          src={`${import.meta.env.BASE_URL}cwgym.webp`}
+          alt=""
+          width={44}
+          height={44}
+        />
         <nav ref={menu} aria-label="Menú principal" className="menu">
           <NavLink to={RUTA_INICIO[sesion.rol]} end>
             Inicio
